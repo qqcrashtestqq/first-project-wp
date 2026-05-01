@@ -1,0 +1,31 @@
+[30-Apr-2026 10:01:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function get_head() in C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\header.php:15
+Stack trace:
+#0 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template.php(814): require_once()
+#1 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template.php(749): load_template('C:\\Users\\artem\\...', true, Array)
+#2 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#3 C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\index.php(15): get_header()
+#4 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\artem\\...')
+#5 C:\Users\artem\Local Sites\first-project\app\public\wp-blog-header.php(19): require_once('C:\\Users\\artem\\...')
+#6 C:\Users\artem\Local Sites\first-project\app\public\index.php(17): require('C:\\Users\\artem\\...')
+#7 {main}
+  thrown in C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\header.php on line 15
+[30-Apr-2026 10:47:10 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "console" in C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\functions.php:152
+Stack trace:
+#0 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\class-wp-hook.php(341): first_project_scripts('')
+#1 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#2 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#3 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\script-loader.php(2311): do_action('wp_enqueue_scri...')
+#4 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\class-wp-hook.php(341): wp_enqueue_scripts('')
+#5 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#6 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\plugin.php(522): WP_Hook->do_action(Array)
+#7 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\general-template.php(3197): do_action('wp_head')
+#8 C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\header.php(20): wp_head()
+#9 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template.php(814): require_once('C:\\Users\\artem\\...')
+#10 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template.php(749): load_template('C:\\Users\\artem\\...', true, Array)
+#11 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\general-template.php(48): locate_template(Array, true, true, Array)
+#12 C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\index.php(15): get_header()
+#13 C:\Users\artem\Local Sites\first-project\app\public\wp-includes\template-loader.php(132): include('C:\\Users\\artem\\...')
+#14 C:\Users\artem\Local Sites\first-project\app\public\wp-blog-header.php(19): require_once('C:\\Users\\artem\\...')
+#15 C:\Users\artem\Local Sites\first-project\app\public\index.php(17): require('C:\\Users\\artem\\...')
+#16 {main}
+  thrown in C:\Users\artem\Local Sites\first-project\app\public\wp-content\themes\first-project\functions.php on line 152
